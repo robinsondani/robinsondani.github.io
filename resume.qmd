@@ -1,64 +1,123 @@
 ---
 layout: cv
-title: Danielle's Robinson CV
+title: Danielle Robinson Resume
 ---
+
 # Danielle Robinson
-Physicist, Mathematician, Cambridge professor.
+
+Data Science Student | Brigham Young University–Idaho
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
-</div>
 
+<a href="mailto:daniellerobinson082@gmail.com">daniellerobinson082@gmail.com</a> |
+<a href="https://github.com/robinsondani">GitHub</a>
+
+</div>
 
 ## Currently
 
-Student at Brigham Young University-Idaho, studying Data Science and Communications
+Data Science student at Brigham Young University–Idaho pursuing a Bachelor of Science in Data Science with a minor in Communications and a Dance Cluster. Interested in machine learning, database administration, data analytics, and data visualization. Experienced with R, Python, SQL Server, Excel, GitHub, and Quarto.
 
-### Specialized in
-- Data Science
-- Communications
-- Dance
+### Technical Skills
 
+- Programming: R, Python, SQL
+- Data Visualization: ggplot2, Quarto, Excel
+- Databases: SQL Server, Backup & Recovery, Security Administration
+- Analytics: Data Cleaning, Data Wrangling, Predictive Modeling
+- Tools: GitHub, RStudio, VS Code, Excel
 
 ## Education
 
-`2021-2025`
-__Thunder Ridge High School, Ammon, Idaho__
+`September 2025 – Present`
 
-`2023-2025`
-__College Of Southern Idaho__
-- Associate of Liberal Arts
-`September 2025-Now`
-__Brigham Young University-Idaho__
+__Brigham Young University–Idaho__
+
 - Bachelor of Science in Data Science
 - Minor in Communications
+- Dance Cluster
 
+`2023 – 2025`
 
-## Occupation
+__College of Southern Idaho__
 
-`07/2020 – 04/2022`  
-__Idaho Falls Wood‑n‑Crafts__, Idaho Falls, ID  
-- Customer Service / Cashier  
-- Supported customers through the purchasing process and product location.  
-- Answered customer calls with efficiency and friendliness.  
-- Organized and replenished merchandise for an appealing sales floor.  
-- Maintained a clean, professional, and inviting work environment.
+- Associate of Liberal Arts
 
-`05/2024 – 02/2025`  
-__Buckle Youth__, Idaho Falls, ID  
-- Customer Service / Cashier  
-- Delivered exceptional customer service and memorable shopping experiences.  
-- Leveraged strong product knowledge to drive sales and mentor team members.  
-- Maintained professionalism and leadership in the manager’s absence.  
-- Guided customers in purchase decisions with personalized recommendations.  
-- Trained new staff on engagement strategies and sales techniques.
+`2021 – 2025`
 
+__Thunder Ridge High School__
 
+Ammon, Idaho
 
+## Projects
 
-<!-- ### Footer
+### Housing Price Prediction
 
-Last updated: May 2013 -->
+- Built and evaluated machine learning models to estimate housing prices.
+- Applied data preprocessing, feature engineering, and XGBoost modeling techniques.
+- Analyzed model performance and prediction accuracy using validation datasets.
+
+### Bike Rental Demand Forecasting
+
+- Developed neural network models to predict bike rental demand.
+- Evaluated model performance using training and validation datasets.
+- Presented findings and recommendations based on predictive results.
+
+### SQL Server Database Administration
+
+- Configured and managed SQL Server databases in local and cloud environments.
+- Performed database backups, restores, and recovery procedures.
+- Implemented user permissions, security controls, and maintenance activities.
+
+### Data Visualization Projects
+
+- Created visualizations and reports using R, ggplot2, and Quarto.
+- Communicated insights through dashboards and data storytelling.
+- Produced analytical reports from real-world datasets.
+
+## Work Experience
+
+`May 2024 – February 2025`
+
+__Buckle Youth__ | Idaho Falls, Idaho
+
+Sales Associate / Customer Service
+
+- Delivered exceptional customer service and personalized shopping experiences.
+- Assisted customers with product selection and purchasing decisions.
+- Helped train and support new team members.
+- Maintained store presentation and merchandising standards.
+
+`July 2020 – April 2022`
+
+__Idaho Falls Wood-n-Crafts__ | Idaho Falls, Idaho
+
+Customer Service Associate / Cashier
+
+- Assisted customers with purchases and product questions.
+- Processed transactions accurately and efficiently.
+- Maintained inventory displays and store organization.
+- Supported daily operations while providing friendly customer service.
+
+## Leadership and Activities
+
+### Dance
+
+- Participated in dance training, rehearsals, and performances.
+- Collaborated effectively in team environments.
+- Demonstrated commitment, discipline, and time management through performance preparation.
+
+## Professional Strengths
+
+- Problem Solving
+- Analytical Thinking
+- Data Analysis
+- Database Management
+- Technical Communication
+- Team Collaboration
+- Organization
+- Adaptability
+- Attention to Detail
+
+## Career Goals
+
+Seeking opportunities to apply data science, analytics, machine learning, and database management skills to solve real-world business problems and support data-driven decision making.
