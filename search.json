@@ -1,112 +1,22 @@
 [
   {
-    "objectID": "Machine_Learning/project4.html",
-    "href": "Machine_Learning/project4.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "cleansing.html",
+    "href": "cleansing.html",
+    "title": "about me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning",
-      "Project 4"
+      "Data Cleansing"
     ]
   },
   {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "cleansing.html#title-2-header",
+    "href": "cleansing.html#title-2-header",
+    "title": "about me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Competition/project5.html",
-    "href": "Competition/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project4.html",
-    "href": "Full_Stack/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project4.html",
-    "href": "Cleansing_Projects/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 2"
+      "Data Cleansing"
     ]
   },
   {
@@ -121,23 +31,14 @@
     ]
   },
   {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
+    "objectID": "Cleansing_Projects/project5.html",
+    "href": "Cleansing_Projects/project5.html",
+    "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
+      "Data Cleansing",
+      "Project 5"
     ]
   },
   {
@@ -161,46 +62,103 @@
     ]
   },
   {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "Data Science Student | Brigham Young University–Idaho\n\ndaniellerobinson082@gmail.com | GitHub\n\n\n\nData Science student at Brigham Young University–Idaho pursuing a Bachelor of Science in Data Science with a minor in Communications and a Dance Cluster. Interested in machine learning, database administration, data analytics, and data visualization. Experienced with R, Python, SQL Server, Excel, GitHub, and Quarto.\n\n\n\nProgramming: R, Python, SQL\nData Visualization: ggplot2, Quarto, Excel\nDatabases: SQL Server, Backup & Recovery, Security Administration\nAnalytics: Data Cleaning, Data Wrangling, Predictive Modeling\nTools: GitHub, RStudio, VS Code, Excel\n\n\n\n\n\nSeptember 2025 – Present\nBrigham Young University–Idaho\n\nBachelor of Science in Data Science\nMinor in Communications\nDance Cluster\n\n2023 – 2025\nCollege of Southern Idaho\n\nAssociate of Liberal Arts\n\n2021 – 2025\nThunder Ridge High School\nAmmon, Idaho\n\n\n\n\n\n\nBuilt and evaluated machine learning models to estimate housing prices.\nApplied data preprocessing, feature engineering, and XGBoost modeling techniques.\nAnalyzed model performance and prediction accuracy using validation datasets.\n\n\n\n\n\nDeveloped neural network models to predict bike rental demand.\nEvaluated model performance using training and validation datasets.\nPresented findings and recommendations based on predictive results.\n\n\n\n\n\nConfigured and managed SQL Server databases in local and cloud environments.\nPerformed database backups, restores, and recovery procedures.\nImplemented user permissions, security controls, and maintenance activities.\n\n\n\n\n\nCreated visualizations and reports using R, ggplot2, and Quarto.\nCommunicated insights through dashboards and data storytelling.\nProduced analytical reports from real-world datasets.\n\n\n\n\n\nMay 2024 – February 2025\nBuckle Youth | Idaho Falls, Idaho\nSales Associate / Customer Service\n\nDelivered exceptional customer service and personalized shopping experiences.\nAssisted customers with product selection and purchasing decisions.\nHelped train and support new team members.\nMaintained store presentation and merchandising standards.\n\nJuly 2020 – April 2022\nIdaho Falls Wood-n-Crafts | Idaho Falls, Idaho\nCustomer Service Associate / Cashier\n\nAssisted customers with purchases and product questions.\nProcessed transactions accurately and efficiently.\nMaintained inventory displays and store organization.\nSupported daily operations while providing friendly customer service.\n\n\n\n\n\n\n\nParticipated in dance training, rehearsals, and performances.\nCollaborated effectively in team environments.\nDemonstrated commitment, discipline, and time management through performance preparation.\n\n\n\n\n\n\nProblem Solving\nAnalytical Thinking\nData Analysis\nDatabase Management\nTechnical Communication\nTeam Collaboration\nOrganization\nAdaptability\nAttention to Detail\n\n\n\n\nSeeking opportunities to apply data science, analytics, machine learning, and database management skills to solve real-world business problems and support data-driven decision making."
+  },
+  {
+    "objectID": "resume.html#currently",
+    "href": "resume.html#currently",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "Data Science student at Brigham Young University–Idaho pursuing a Bachelor of Science in Data Science with a minor in Communications and a Dance Cluster. Interested in machine learning, database administration, data analytics, and data visualization. Experienced with R, Python, SQL Server, Excel, GitHub, and Quarto.\n\n\n\nProgramming: R, Python, SQL\nData Visualization: ggplot2, Quarto, Excel\nDatabases: SQL Server, Backup & Recovery, Security Administration\nAnalytics: Data Cleaning, Data Wrangling, Predictive Modeling\nTools: GitHub, RStudio, VS Code, Excel"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "September 2025 – Present\nBrigham Young University–Idaho\n\nBachelor of Science in Data Science\nMinor in Communications\nDance Cluster\n\n2023 – 2025\nCollege of Southern Idaho\n\nAssociate of Liberal Arts\n\n2021 – 2025\nThunder Ridge High School\nAmmon, Idaho"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "Built and evaluated machine learning models to estimate housing prices.\nApplied data preprocessing, feature engineering, and XGBoost modeling techniques.\nAnalyzed model performance and prediction accuracy using validation datasets.\n\n\n\n\n\nDeveloped neural network models to predict bike rental demand.\nEvaluated model performance using training and validation datasets.\nPresented findings and recommendations based on predictive results.\n\n\n\n\n\nConfigured and managed SQL Server databases in local and cloud environments.\nPerformed database backups, restores, and recovery procedures.\nImplemented user permissions, security controls, and maintenance activities.\n\n\n\n\n\nCreated visualizations and reports using R, ggplot2, and Quarto.\nCommunicated insights through dashboards and data storytelling.\nProduced analytical reports from real-world datasets."
+  },
+  {
+    "objectID": "resume.html#work-experience",
+    "href": "resume.html#work-experience",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "May 2024 – February 2025\nBuckle Youth | Idaho Falls, Idaho\nSales Associate / Customer Service\n\nDelivered exceptional customer service and personalized shopping experiences.\nAssisted customers with product selection and purchasing decisions.\nHelped train and support new team members.\nMaintained store presentation and merchandising standards.\n\nJuly 2020 – April 2022\nIdaho Falls Wood-n-Crafts | Idaho Falls, Idaho\nCustomer Service Associate / Cashier\n\nAssisted customers with purchases and product questions.\nProcessed transactions accurately and efficiently.\nMaintained inventory displays and store organization.\nSupported daily operations while providing friendly customer service."
+  },
+  {
+    "objectID": "resume.html#leadership-and-activities",
+    "href": "resume.html#leadership-and-activities",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "Participated in dance training, rehearsals, and performances.\nCollaborated effectively in team environments.\nDemonstrated commitment, discipline, and time management through performance preparation."
+  },
+  {
+    "objectID": "resume.html#professional-strengths",
+    "href": "resume.html#professional-strengths",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "Problem Solving\nAnalytical Thinking\nData Analysis\nDatabase Management\nTechnical Communication\nTeam Collaboration\nOrganization\nAdaptability\nAttention to Detail"
+  },
+  {
+    "objectID": "resume.html#career-goals",
+    "href": "resume.html#career-goals",
+    "title": "Danielle Robinson Resume",
+    "section": "",
+    "text": "Seeking opportunities to apply data science, analytics, machine learning, and database management skills to solve real-world business problems and support data-driven decision making."
+  },
+  {
+    "objectID": "Competition/project1.html",
+    "href": "Competition/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
-      "Project 3"
+      "Competition",
+      "Project 1"
     ]
   },
   {
-    "objectID": "Story_Telling/project5.html",
-    "href": "Story_Telling/project5.html",
+    "objectID": "Competition/project5.html",
+    "href": "Competition/project5.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
+      "Competition",
       "Project 5"
     ]
   },
   {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "about me",
     "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
+    "text": "MarkDown Basics"
   },
   {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
+    "objectID": "index.html#title-2-header",
+    "href": "index.html#title-2-header",
     "title": "about me",
     "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
+    "text": "MarkDown Basics"
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
     "objectID": "Cleansing_Exploration/project4.html",
@@ -217,45 +175,147 @@
     "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "cleansing.html",
-    "href": "cleansing.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Data Cleansing"
+      "Machine Learning",
+      "Project 3"
     ]
   },
   {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
-    "title": "about me",
+    "objectID": "Machine_Learning/project4.html",
+    "href": "Machine_Learning/project4.html",
+    "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Data Cleansing"
+      "Machine Learning",
+      "Project 4"
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project5.html",
-    "href": "Cleansing_Exploration/project5.html",
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 2"
+    ]
   },
   {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project4.html",
+    "href": "Story_Telling/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project5.html",
+    "href": "Full_Stack/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project2.html",
+    "href": "Full_Stack/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project4.html",
+    "href": "Full_Stack/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project3.html",
+    "href": "Full_Stack/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project5.html",
+    "href": "Story_Telling/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
   },
   {
     "objectID": "exploration.html",
@@ -278,100 +338,25 @@
     ]
   },
   {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
+    "objectID": "Machine_Learning/project5.html",
+    "href": "Machine_Learning/project5.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project4.html",
-    "href": "Story_Telling/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Danielle’s Robinson CV",
-    "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page  | Download PDF\n\n\n\nStudent at Brigham Young University-Idaho, studying Data Science and Communications\n\n\n\nData Science\nCommunications\nDance\n\n\n\n\n\n2021-2025 Thunder Ridge High School, Ammon, Idaho\n2023-2025 College Of Southern Idaho - Associate of Liberal Arts September 2025-Now Brigham Young University-Idaho - Bachelor of Science in Data Science - Minor in Communications\n\n\n\n07/2020 – 04/2022\nIdaho Falls Wood‑n‑Crafts, Idaho Falls, ID\n- Customer Service / Cashier\n- Supported customers through the purchasing process and product location.\n- Answered customer calls with efficiency and friendliness.\n- Organized and replenished merchandise for an appealing sales floor.\n- Maintained a clean, professional, and inviting work environment.\n05/2024 – 02/2025\nBuckle Youth, Idaho Falls, ID\n- Customer Service / Cashier\n- Delivered exceptional customer service and memorable shopping experiences.\n- Leveraged strong product knowledge to drive sales and mentor team members.\n- Maintained professionalism and leadership in the manager’s absence.\n- Guided customers in purchase decisions with personalized recommendations.\n- Trained new staff on engagement strategies and sales techniques."
-  },
-  {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Danielle’s Robinson CV",
-    "section": "",
-    "text": "Student at Brigham Young University-Idaho, studying Data Science and Communications\n\n\n\nData Science\nCommunications\nDance"
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Danielle’s Robinson CV",
-    "section": "",
-    "text": "2021-2025 Thunder Ridge High School, Ammon, Idaho\n2023-2025 College Of Southern Idaho - Associate of Liberal Arts September 2025-Now Brigham Young University-Idaho - Bachelor of Science in Data Science - Minor in Communications"
-  },
-  {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Danielle’s Robinson CV",
-    "section": "",
-    "text": "07/2020 – 04/2022\nIdaho Falls Wood‑n‑Crafts, Idaho Falls, ID\n- Customer Service / Cashier\n- Supported customers through the purchasing process and product location.\n- Answered customer calls with efficiency and friendliness.\n- Organized and replenished merchandise for an appealing sales floor.\n- Maintained a clean, professional, and inviting work environment.\n05/2024 – 02/2025\nBuckle Youth, Idaho Falls, ID\n- Customer Service / Cashier\n- Delivered exceptional customer service and memorable shopping experiences.\n- Leveraged strong product knowledge to drive sales and mentor team members.\n- Maintained professionalism and leadership in the manager’s absence.\n- Guided customers in purchase decisions with personalized recommendations.\n- Trained new staff on engagement strategies and sales techniques."
-  },
-  {
-    "objectID": "Cleansing_Projects/project5.html",
-    "href": "Cleansing_Projects/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
+      "Machine Learning",
       "Project 5"
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project3.html",
-    "href": "Cleansing_Projects/project3.html",
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Data Cleansing",
-      "Project 3"
+      "Machine Learning",
+      "Project 1"
     ]
   },
   {
@@ -395,36 +380,37 @@
     ]
   },
   {
-    "objectID": "Full_Stack/project5.html",
-    "href": "Full_Stack/project5.html",
+    "objectID": "Cleansing_Exploration/project5.html",
+    "href": "Cleansing_Exploration/project5.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "full_stack.html",
+    "href": "full_stack.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
     "crumbs": [
-      "Full Stack",
-      "Project 5"
+      "Full Stack"
     ]
   },
   {
-    "objectID": "Full_Stack/project3.html",
-    "href": "Full_Stack/project3.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "full_stack.html#title-2-header",
+    "href": "full_stack.html#title-2-header",
+    "title": "about me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "MarkDown Basics",
     "crumbs": [
-      "Full Stack",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 1"
+      "Full Stack"
     ]
   },
   {
@@ -450,24 +436,66 @@
     ]
   },
   {
-    "objectID": "Machine_Learning/project5.html",
-    "href": "Machine_Learning/project5.html",
+    "objectID": "Competition/project3.html",
+    "href": "Competition/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
-      "Project 5"
+      "Competition",
+      "Project 3"
     ]
   },
   {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
+      "Data Cleansing",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project4.html",
+    "href": "Cleansing_Projects/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project3.html",
+    "href": "Cleansing_Projects/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
       "Project 3"
     ]
   }
