@@ -14,17 +14,49 @@ Data Science Student | Brigham Young University–Idaho
 
 </div>
 
-## Currently
+## Professional Summary
 
-Data Science student at Brigham Young University–Idaho pursuing a Bachelor of Science in Data Science with a minor in Communications and a Dance Cluster. Interested in machine learning, database administration, data analytics, and data visualization. Experienced with R, Python, SQL Server, Excel, GitHub, and Quarto.
+Data Science student at Brigham Young University–Idaho with experience in data analytics, data wrangling, machine learning, database administration, cloud computing, and data visualization. Skilled in transforming raw data into meaningful insights using R, Python, SQL, and visualization tools. Strong analytical and problem-solving abilities developed through academic projects, collaborative work, and cloud-based deployments.
 
-### Technical Skills
+## Technical Skills
 
-- Programming: R, Python, SQL
-- Data Visualization: ggplot2, Quarto, Excel
-- Databases: SQL Server, Backup & Recovery, Security Administration
-- Analytics: Data Cleaning, Data Wrangling, Predictive Modeling
-- Tools: GitHub, RStudio, VS Code, Excel
+### Programming & Analytics
+- R
+- Python
+- SQL
+- Quarto
+- RStudio
+- VS Code
+
+### Data Science
+- Data Wrangling
+- Data Cleaning
+- Data Visualization
+- ggplot2
+- Exploratory Data Analysis
+- Statistical Analysis
+- Machine Learning
+- Predictive Modeling
+
+### Databases
+- SQL Server
+- MySQL
+- Database Administration
+- Backup & Recovery
+- Security Administration
+- Query Development
+
+### Cloud & Development
+- Google Cloud Platform (GCP)
+- Kubernetes
+- Terraform
+- Git
+- GitHub
+- Containerized Applications
+
+### Business Tools
+- Excel
+- Microsoft Office
 
 ## Education
 
@@ -36,43 +68,59 @@ __Brigham Young University–Idaho__
 - Minor in Communications
 - Dance Cluster
 
+Relevant Coursework:
+- Data Wrangling & Visualization
+- Machine Learning
+- Database Administration
+- Cloud Computing
+- Statistics
+- Data Analytics
+
 `2023 – 2025`
 
 __College of Southern Idaho__
 
 - Associate of Liberal Arts
 
-`2021 – 2025`
-
-__Thunder Ridge High School__
-
-Ammon, Idaho
-
 ## Projects
+
+### Data Wrangling and Visualization Projects
+
+- Cleaned, transformed, and analyzed real-world datasets using R and tidyverse.
+- Combined data from multiple sources through joins and data wrangling techniques.
+- Created professional visualizations using ggplot2 and Quarto.
+- Communicated insights through reports and data storytelling.
 
 ### Housing Price Prediction
 
 - Built and evaluated machine learning models to estimate housing prices.
-- Applied data preprocessing, feature engineering, and XGBoost modeling techniques.
-- Analyzed model performance and prediction accuracy using validation datasets.
+- Applied feature engineering and data preprocessing techniques.
+- Assessed model accuracy using validation datasets and performance metrics.
 
 ### Bike Rental Demand Forecasting
 
 - Developed neural network models to predict bike rental demand.
-- Evaluated model performance using training and validation datasets.
-- Presented findings and recommendations based on predictive results.
+- Compared model performance using training and validation datasets.
+- Presented findings and recommendations based on analytical results.
 
 ### SQL Server Database Administration
 
-- Configured and managed SQL Server databases in local and cloud environments.
-- Performed database backups, restores, and recovery procedures.
-- Implemented user permissions, security controls, and maintenance activities.
+- Configured and managed SQL Server databases.
+- Performed backups, restores, recovery procedures, and maintenance tasks.
+- Implemented permissions, security controls, encryption, and database management practices.
 
-### Data Visualization Projects
+### Kubernetes Website Deployment
 
-- Created visualizations and reports using R, ggplot2, and Quarto.
-- Communicated insights through dashboards and data storytelling.
-- Produced analytical reports from real-world datasets.
+- Deployed a WordPress website and MySQL database using Kubernetes on Google Cloud Platform.
+- Configured persistent storage and containerized applications.
+- Demonstrated Kubernetes self-healing and high availability capabilities.
+- Managed cloud resources using kubectl and Google Cloud services.
+
+### Machine Learning Model Evaluation
+
+- Evaluated and compared multiple text-generation and machine learning models.
+- Analyzed model performance and documented findings.
+- Presented technical results and recommendations through written reports and presentations.
 
 ## Work Experience
 
@@ -82,10 +130,10 @@ __Buckle Youth__ | Idaho Falls, Idaho
 
 Sales Associate / Customer Service
 
-- Delivered exceptional customer service and personalized shopping experiences.
+- Delivered personalized customer service and sales support.
 - Assisted customers with product selection and purchasing decisions.
-- Helped train and support new team members.
-- Maintained store presentation and merchandising standards.
+- Trained and supported new team members.
+- Maintained store presentation, inventory, and merchandising standards.
 
 `July 2020 – April 2022`
 
@@ -93,31 +141,32 @@ __Idaho Falls Wood-n-Crafts__ | Idaho Falls, Idaho
 
 Customer Service Associate / Cashier
 
-- Assisted customers with purchases and product questions.
 - Processed transactions accurately and efficiently.
+- Assisted customers with purchases and product questions.
 - Maintained inventory displays and store organization.
-- Supported daily operations while providing friendly customer service.
+- Supported daily store operations in a fast-paced environment.
 
 ## Leadership and Activities
 
 ### Dance
 
-- Participated in dance training, rehearsals, and performances.
-- Collaborated effectively in team environments.
-- Demonstrated commitment, discipline, and time management through performance preparation.
+- Participated in rehearsals, performances, and collaborative productions.
+- Demonstrated discipline, teamwork, and time-management skills.
+- Balanced academic, extracurricular, and project responsibilities.
 
 ## Professional Strengths
 
+- Data Analysis
 - Problem Solving
 - Analytical Thinking
-- Data Analysis
 - Database Management
 - Technical Communication
 - Team Collaboration
-- Organization
 - Adaptability
 - Attention to Detail
+- Project Management
+- Continuous Learning
 
 ## Career Goals
 
-Seeking opportunities to apply data science, analytics, machine learning, and database management skills to solve real-world business problems and support data-driven decision making.
+Seeking internships and entry-level opportunities in data science, analytics, machine learning, database administration, or business intelligence where I can apply technical and analytical skills to solve real-world problems and support data-driven decision making.
